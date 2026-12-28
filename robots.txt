@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prapti-bee-and-animal-farm.vercel.app/sitemap.xml
